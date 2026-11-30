@@ -70,7 +70,9 @@
     "tech:Google AI:https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/",
     "federal_reserve:https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
     "tech:OpenAI News:https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
-    "binance:https://www.binance.com/en/support/announcement/95c463396a034f1ab3994814225e6d69|service recovery update withdrawals recovery work complete 2026 11 26"
+    "binance:https://www.binance.com/en/support/announcement/95c463396a034f1ab3994814225e6d69|service recovery update withdrawals recovery work complete 2026 11 26",
+    "tech:OpenAI News:https://openai.com/business/customer-stories/netomi-2026",
+    "tech:Google AI:https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/"
   ],
   "published_messages": {
     "binance:https://www.binance.com/en/support/announcement/2d83c325ab6e49c6bd6c5de8803b11a6|security incident recovery update 6 withdrawals reopen for more assets 2026 11 03": {
@@ -324,6 +326,15 @@
       "telegram_chat_id": -1003754072182,
       "telegram_date": 1795722403,
       "recorded_at": "2026-11-26T19:46:43.936178+00:00"
+    },
+    "tech:Google AI:https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/": {
+      "source": "Google AI",
+      "title": "How agents are reshaping software engineering",
+      "relevance": "MEDIA",
+      "telegram_message_id": 1053,
+      "telegram_chat_id": -1003754072182,
+      "telegram_date": 1796081838,
+      "recorded_at": "2026-11-30T23:37:18.357849+00:00"
     }
   },
   "alert_checked_ids": [
