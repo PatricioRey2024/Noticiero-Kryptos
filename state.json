@@ -72,7 +72,8 @@
     "tech:OpenAI News:https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
     "binance:https://www.binance.com/en/support/announcement/95c463396a034f1ab3994814225e6d69|service recovery update withdrawals recovery work complete 2026 11 26",
     "tech:OpenAI News:https://openai.com/business/customer-stories/netomi-2026",
-    "tech:Google AI:https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/"
+    "tech:Google AI:https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+    "coinbase:jmq31z9j8tnq:zxx6j35zn46t"
   ],
   "published_messages": {
     "binance:https://www.binance.com/en/support/announcement/2d83c325ab6e49c6bd6c5de8803b11a6|security incident recovery update 6 withdrawals reopen for more assets 2026 11 03": {
@@ -335,6 +336,15 @@
       "telegram_chat_id": -1003754072182,
       "telegram_date": 1796081838,
       "recorded_at": "2026-11-30T23:37:18.357849+00:00"
+    },
+    "coinbase:jmq31z9j8tnq:zxx6j35zn46t": {
+      "source": "Coinbase Status",
+      "title": "Paused Sends/Receives - Cosmos (ATOM)",
+      "relevance": "ALTA",
+      "telegram_message_id": 1055,
+      "telegram_chat_id": -1003754072182,
+      "telegram_date": 1796093846,
+      "recorded_at": "2026-12-01T02:57:26.280449+00:00"
     }
   },
   "alert_checked_ids": [
@@ -395,6 +405,7 @@
     "tech:OpenAI News:https://openai.com/index/searching-for-distant-planets-with-astra",
     "tech:Google AI:https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/",
     "tech:OpenAI News:https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
-    "coinbase:q7sjgtdt3b0t:y5d9qbpdw6kg"
+    "coinbase:q7sjgtdt3b0t:y5d9qbpdw6kg",
+    "coinbase:jmq31z9j8tnq:zxx6j35zn46t"
   ]
 }
