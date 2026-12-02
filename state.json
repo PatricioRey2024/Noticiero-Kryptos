@@ -73,7 +73,9 @@
     "binance:https://www.binance.com/en/support/announcement/95c463396a034f1ab3994814225e6d69|service recovery update withdrawals recovery work complete 2026 11 26",
     "tech:OpenAI News:https://openai.com/business/customer-stories/netomi-2026",
     "tech:Google AI:https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
-    "coinbase:jmq31z9j8tnq:zxx6j35zn46t"
+    "coinbase:jmq31z9j8tnq:zxx6j35zn46t",
+    "federal_reserve:https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
+    "tech:OpenAI News:https://openai.com/index/openai-aws-reinvent-2026"
   ],
   "published_messages": {
     "binance:https://www.binance.com/en/support/announcement/2d83c325ab6e49c6bd6c5de8803b11a6|security incident recovery update 6 withdrawals reopen for more assets 2026 11 03": {
@@ -345,6 +347,24 @@
       "telegram_chat_id": -1003754072182,
       "telegram_date": 1796093846,
       "recorded_at": "2026-12-01T02:57:26.280449+00:00"
+    },
+    "federal_reserve:https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm": {
+      "source": "Federal Reserve",
+      "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
+      "relevance": "MEDIA",
+      "telegram_message_id": 1062,
+      "telegram_chat_id": -1003754072182,
+      "telegram_date": 1796199109,
+      "recorded_at": "2026-12-02T08:11:49.544955+00:00"
+    },
+    "tech:OpenAI News:https://openai.com/index/openai-aws-reinvent-2026": {
+      "source": "OpenAI News",
+      "title": "OpenAI and AWS expand partnership at re:Invent",
+      "relevance": "MEDIA",
+      "telegram_message_id": 1063,
+      "telegram_chat_id": -1003754072182,
+      "telegram_date": 1796199111,
+      "recorded_at": "2026-12-02T08:11:51.255249+00:00"
     }
   },
   "alert_checked_ids": [
