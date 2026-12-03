@@ -75,7 +75,9 @@
     "tech:Google AI:https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
     "coinbase:jmq31z9j8tnq:zxx6j35zn46t",
     "federal_reserve:https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
-    "tech:OpenAI News:https://openai.com/index/openai-aws-reinvent-2026"
+    "tech:OpenAI News:https://openai.com/index/openai-aws-reinvent-2026",
+    "tech:OpenAI News:https://openai.com/index/the-demand-for-frontier-intelligence",
+    "tech:Microsoft AI:https://www.microsoft.com/en-us/microsoft-cloud/blog/general/2026/12/01/ai-adoption-takes-a-culture-of-change-not-just-training/"
   ],
   "published_messages": {
     "binance:https://www.binance.com/en/support/announcement/2d83c325ab6e49c6bd6c5de8803b11a6|security incident recovery update 6 withdrawals reopen for more assets 2026 11 03": {
@@ -365,6 +367,15 @@
       "telegram_chat_id": -1003754072182,
       "telegram_date": 1796199111,
       "recorded_at": "2026-12-02T08:11:51.255249+00:00"
+    },
+    "tech:OpenAI News:https://openai.com/index/the-demand-for-frontier-intelligence": {
+      "source": "OpenAI News",
+      "title": "The demand for frontier intelligence",
+      "relevance": "MEDIA",
+      "telegram_message_id": 1078,
+      "telegram_chat_id": -1003754072182,
+      "telegram_date": 1796302190,
+      "recorded_at": "2026-12-03T12:49:50.852857+00:00"
     }
   },
   "alert_checked_ids": [
