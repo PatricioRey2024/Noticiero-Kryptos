@@ -78,7 +78,10 @@
     "tech:OpenAI News:https://openai.com/index/openai-aws-reinvent-2026",
     "tech:OpenAI News:https://openai.com/index/the-demand-for-frontier-intelligence",
     "tech:Microsoft AI:https://www.microsoft.com/en-us/microsoft-cloud/blog/general/2026/12/01/ai-adoption-takes-a-culture-of-change-not-just-training/",
-    "bls:https://www.bls.gov/news.release/archives/empsit_12042026.htm"
+    "bls:https://www.bls.gov/news.release/archives/empsit_12042026.htm",
+    "tech:OpenAI News:https://openai.com/index/expanding-ai-access-california-government",
+    "tech:Google AI:https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+    "tech:Microsoft AI:https://www.microsoft.com/en-us/microsoft-cloud/blog/general/2026/12/03/how-do-you-scale-employee-built-ai-agents-across-the-business-lessons-from-bdo-usa/"
   ],
   "published_messages": {
     "binance:https://www.binance.com/en/support/announcement/2d83c325ab6e49c6bd6c5de8803b11a6|security incident recovery update 6 withdrawals reopen for more assets 2026 11 03": {
@@ -386,6 +389,24 @@
       "telegram_chat_id": -1003754072182,
       "telegram_date": 1796410088,
       "recorded_at": "2026-12-04T18:48:08.981735+00:00"
+    },
+    "tech:Google AI:https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/": {
+      "source": "Google AI",
+      "title": "Introducing mid-conversation instructions in the Gemini API",
+      "relevance": "MEDIA",
+      "telegram_message_id": 1094,
+      "telegram_chat_id": -1003754072182,
+      "telegram_date": 1796412223,
+      "recorded_at": "2026-12-04T19:23:43.559015+00:00"
+    },
+    "tech:Microsoft AI:https://www.microsoft.com/en-us/microsoft-cloud/blog/general/2026/12/03/how-do-you-scale-employee-built-ai-agents-across-the-business-lessons-from-bdo-usa/": {
+      "source": "Microsoft AI",
+      "title": "How do you scale employee-built AI agents across the business? Lessons from BDO USA",
+      "relevance": "MEDIA",
+      "telegram_message_id": 1095,
+      "telegram_chat_id": -1003754072182,
+      "telegram_date": 1796412229,
+      "recorded_at": "2026-12-04T19:23:49.493599+00:00"
     }
   },
   "alert_checked_ids": [
