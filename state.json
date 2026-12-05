@@ -81,7 +81,8 @@
     "bls:https://www.bls.gov/news.release/archives/empsit_12042026.htm",
     "tech:OpenAI News:https://openai.com/index/expanding-ai-access-california-government",
     "tech:Google AI:https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
-    "tech:Microsoft AI:https://www.microsoft.com/en-us/microsoft-cloud/blog/general/2026/12/03/how-do-you-scale-employee-built-ai-agents-across-the-business-lessons-from-bdo-usa/"
+    "tech:Microsoft AI:https://www.microsoft.com/en-us/microsoft-cloud/blog/general/2026/12/03/how-do-you-scale-employee-built-ai-agents-across-the-business-lessons-from-bdo-usa/",
+    "tech:OpenAI News:https://openai.com/index/joint-statement-recent-advances-cryptography"
   ],
   "published_messages": {
     "binance:https://www.binance.com/en/support/announcement/2d83c325ab6e49c6bd6c5de8803b11a6|security incident recovery update 6 withdrawals reopen for more assets 2026 11 03": {
@@ -407,6 +408,15 @@
       "telegram_chat_id": -1003754072182,
       "telegram_date": 1796412229,
       "recorded_at": "2026-12-04T19:23:49.493599+00:00"
+    },
+    "tech:OpenAI News:https://openai.com/index/joint-statement-recent-advances-cryptography": {
+      "source": "OpenAI News",
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "relevance": "ALTA",
+      "telegram_message_id": 1097,
+      "telegram_chat_id": -1003754072182,
+      "telegram_date": 1796496053,
+      "recorded_at": "2026-12-05T18:40:53.945865+00:00"
     }
   },
   "alert_checked_ids": [
@@ -478,6 +488,8 @@
     "tech:OpenAI News:https://openai.com/index/expanding-ai-access-california-government",
     "tech:Microsoft AI:https://www.microsoft.com/en-us/microsoft-cloud/blog/general/2026/12/03/how-do-you-scale-employee-built-ai-agents-across-the-business-lessons-from-bdo-usa/",
     "federal_reserve:https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm",
-    "coinbase:jflf3qr8qjvn:7cs52l11hmcn"
+    "coinbase:jflf3qr8qjvn:7cs52l11hmcn",
+    "coinbase:h0k232jxtfhh:3yfz6mxv44rb",
+    "tech:OpenAI News:https://openai.com/index/joint-statement-recent-advances-cryptography"
   ]
 }
