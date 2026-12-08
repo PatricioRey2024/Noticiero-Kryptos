@@ -86,7 +86,9 @@
     "federal_reserve:https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm",
     "coinbase:h0k232jxtfhh:3yfz6mxv44rb",
     "tech:Google AI:https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
-    "fundamental:ONU Ginebra - Comunicados:https://www.ungeneva.org/en/news-media/press-release/2026/12/secretary-general-remarks-high-level-conference-humanity-war"
+    "fundamental:ONU Ginebra - Comunicados:https://www.ungeneva.org/en/news-media/press-release/2026/12/secretary-general-remarks-high-level-conference-humanity-war",
+    "tech:OpenAI News:https://openai.com/index/vulnerability-response-with-ai",
+    "tech:Google AI:https://blog.google/products-and-platforms/products/search/nano-banana-3-search/"
   ],
   "published_messages": {
     "binance:https://www.binance.com/en/support/announcement/2d83c325ab6e49c6bd6c5de8803b11a6|security incident recovery update 6 withdrawals reopen for more assets 2026 11 03": {
@@ -421,6 +423,15 @@
       "telegram_chat_id": -1003754072182,
       "telegram_date": 1796496053,
       "recorded_at": "2026-12-05T18:40:53.945865+00:00"
+    },
+    "tech:OpenAI News:https://openai.com/index/vulnerability-response-with-ai": {
+      "source": "OpenAI News",
+      "title": "Scaling a coordinated response to critical vulnerabilities",
+      "relevance": "MEDIA",
+      "telegram_message_id": 1111,
+      "telegram_chat_id": -1003754072182,
+      "telegram_date": 1796767312,
+      "recorded_at": "2026-12-08T22:01:52.522896+00:00"
     }
   },
   "alert_checked_ids": [
