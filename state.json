@@ -88,7 +88,10 @@
     "tech:Google AI:https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
     "fundamental:ONU Ginebra - Comunicados:https://www.ungeneva.org/en/news-media/press-release/2026/12/secretary-general-remarks-high-level-conference-humanity-war",
     "tech:OpenAI News:https://openai.com/index/vulnerability-response-with-ai",
-    "tech:Google AI:https://blog.google/products-and-platforms/products/search/nano-banana-3-search/"
+    "tech:Google AI:https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+    "federal_reserve:https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+    "tech:OpenAI News:https://openai.com/index/violence-interventions-in-chatgpt",
+    "tech:Google AI:https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/"
   ],
   "published_messages": {
     "binance:https://www.binance.com/en/support/announcement/2d83c325ab6e49c6bd6c5de8803b11a6|security incident recovery update 6 withdrawals reopen for more assets 2026 11 03": {
@@ -432,6 +435,24 @@
       "telegram_chat_id": -1003754072182,
       "telegram_date": 1796767312,
       "recorded_at": "2026-12-08T22:01:52.522896+00:00"
+    },
+    "federal_reserve:https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm": {
+      "source": "Federal Reserve",
+      "title": "Federal Reserve issues FOMC statement",
+      "relevance": "ALTA",
+      "telegram_message_id": 1118,
+      "telegram_chat_id": -1003754072182,
+      "telegram_date": 1796864637,
+      "recorded_at": "2026-12-10T01:03:57.228952+00:00"
+    },
+    "tech:OpenAI News:https://openai.com/index/violence-interventions-in-chatgpt": {
+      "source": "OpenAI News",
+      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+      "relevance": "MEDIA",
+      "telegram_message_id": 1119,
+      "telegram_chat_id": -1003754072182,
+      "telegram_date": 1796864638,
+      "recorded_at": "2026-12-10T01:03:58.543124+00:00"
     }
   },
   "alert_checked_ids": [
