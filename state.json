@@ -91,7 +91,8 @@
     "tech:Google AI:https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
     "federal_reserve:https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
     "tech:OpenAI News:https://openai.com/index/violence-interventions-in-chatgpt",
-    "tech:Google AI:https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/"
+    "tech:Google AI:https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+    "bls:https://www.bls.gov/news.release/archives/cpi_12102026.htm"
   ],
   "published_messages": {
     "binance:https://www.binance.com/en/support/announcement/2d83c325ab6e49c6bd6c5de8803b11a6|security incident recovery update 6 withdrawals reopen for more assets 2026 11 03": {
@@ -453,6 +454,15 @@
       "telegram_chat_id": -1003754072182,
       "telegram_date": 1796864638,
       "recorded_at": "2026-12-10T01:03:58.543124+00:00"
+    },
+    "bls:https://www.bls.gov/news.release/archives/cpi_12102026.htm": {
+      "source": "BLS - Inflación CPI",
+      "title": "CPI for all items decreases 0.1% in November; gasoline falls",
+      "relevance": "ALTA",
+      "telegram_message_id": 1121,
+      "telegram_chat_id": -1003754072182,
+      "telegram_date": 1796941421,
+      "recorded_at": "2026-12-10T22:23:41.259078+00:00"
     }
   },
   "alert_checked_ids": [
@@ -529,6 +539,9 @@
     "tech:OpenAI News:https://openai.com/index/joint-statement-recent-advances-cryptography",
     "fundamental:ONU Ginebra - Comunicados:https://www.ungeneva.org/en/news-media/press-release/2026/12/secretary-general-remarks-high-level-conference-humanity-war",
     "tech:OpenAI News:https://openai.com/index/millennium-expands-openai-access",
-    "tech:Microsoft AI:https://www.microsoft.com/en-us/microsoft-cloud/blog/government/2026/12/08/frontier-transformation-in-local-government-the-city-of-barrie/"
+    "tech:Microsoft AI:https://www.microsoft.com/en-us/microsoft-cloud/blog/government/2026/12/08/frontier-transformation-in-local-government-the-city-of-barrie/",
+    "bls:https://www.bls.gov/news.release/archives/cpi_12102026.htm",
+    "tech:OpenAI News:https://openai.com/index/investing-in-san-francisco-housing",
+    "tech:Google AI:https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/"
   ]
 }
