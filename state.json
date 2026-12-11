@@ -92,7 +92,11 @@
     "federal_reserve:https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
     "tech:OpenAI News:https://openai.com/index/violence-interventions-in-chatgpt",
     "tech:Google AI:https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
-    "bls:https://www.bls.gov/news.release/archives/cpi_12102026.htm"
+    "bls:https://www.bls.gov/news.release/archives/cpi_12102026.htm",
+    "federal_reserve:https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm",
+    "tech:OpenAI News:https://openai.com/index/investing-in-san-francisco-housing",
+    "tech:Google AI:https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+    "tech:Microsoft AI:https://www.microsoft.com/en-us/microsoft-cloud/blog/government/2026/12/08/frontier-transformation-in-local-government-the-city-of-barrie/"
   ],
   "published_messages": {
     "binance:https://www.binance.com/en/support/announcement/2d83c325ab6e49c6bd6c5de8803b11a6|security incident recovery update 6 withdrawals reopen for more assets 2026 11 03": {
@@ -463,6 +467,33 @@
       "telegram_chat_id": -1003754072182,
       "telegram_date": 1796941421,
       "recorded_at": "2026-12-10T22:23:41.259078+00:00"
+    },
+    "federal_reserve:https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm": {
+      "source": "Federal Reserve",
+      "title": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
+      "relevance": "MEDIA",
+      "telegram_message_id": 1124,
+      "telegram_chat_id": -1003754072182,
+      "telegram_date": 1796960758,
+      "recorded_at": "2026-12-11T03:45:58.640799+00:00"
+    },
+    "tech:OpenAI News:https://openai.com/index/investing-in-san-francisco-housing": {
+      "source": "OpenAI News",
+      "title": "Investing in San Francisco",
+      "relevance": "MEDIA",
+      "telegram_message_id": 1125,
+      "telegram_chat_id": -1003754072182,
+      "telegram_date": 1796960760,
+      "recorded_at": "2026-12-11T03:46:00.940256+00:00"
+    },
+    "tech:Google AI:https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/": {
+      "source": "Google AI",
+      "title": "New updates to SynthID Detector",
+      "relevance": "MEDIA",
+      "telegram_message_id": 1126,
+      "telegram_chat_id": -1003754072182,
+      "telegram_date": 1796960762,
+      "recorded_at": "2026-12-11T03:46:03.047977+00:00"
     }
   },
   "alert_checked_ids": [
