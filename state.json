@@ -96,7 +96,10 @@
     "federal_reserve:https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm",
     "tech:OpenAI News:https://openai.com/index/investing-in-san-francisco-housing",
     "tech:Google AI:https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
-    "tech:Microsoft AI:https://www.microsoft.com/en-us/microsoft-cloud/blog/government/2026/12/08/frontier-transformation-in-local-government-the-city-of-barrie/"
+    "tech:Microsoft AI:https://www.microsoft.com/en-us/microsoft-cloud/blog/government/2026/12/08/frontier-transformation-in-local-government-the-city-of-barrie/",
+    "federal_reserve:https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm",
+    "coinbase:0tlgts8cn5y8:pqc8hmbrxlw1",
+    "tech:OpenAI News:https://openai.com/index/introducing-gpt-6-3-astra"
   ],
   "published_messages": {
     "binance:https://www.binance.com/en/support/announcement/2d83c325ab6e49c6bd6c5de8803b11a6|security incident recovery update 6 withdrawals reopen for more assets 2026 11 03": {
@@ -494,6 +497,15 @@
       "telegram_chat_id": -1003754072182,
       "telegram_date": 1796960762,
       "recorded_at": "2026-12-11T03:46:03.047977+00:00"
+    },
+    "tech:OpenAI News:https://openai.com/index/introducing-gpt-6-3-astra": {
+      "source": "OpenAI News",
+      "title": "Introducing GPT‑6.3 Astra",
+      "relevance": "MEDIA",
+      "telegram_message_id": 1131,
+      "telegram_chat_id": -1003754072182,
+      "telegram_date": 1797046763,
+      "recorded_at": "2026-12-12T03:39:23.500693+00:00"
     }
   },
   "alert_checked_ids": [
