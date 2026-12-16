@@ -101,7 +101,9 @@
     "coinbase:0tlgts8cn5y8:pqc8hmbrxlw1",
     "tech:OpenAI News:https://openai.com/index/introducing-gpt-6-3-astra",
     "coinbase:wzct5td1z5n7:s2b835k3wvdl",
-    "tech:OpenAI News:https://openai.com/index/norad-tracks-santa-2026"
+    "tech:OpenAI News:https://openai.com/index/norad-tracks-santa-2026",
+    "tech:OpenAI News:https://openai.com/index/the-judgement-bubble",
+    "tech:Google AI:https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/"
   ],
   "published_messages": {
     "binance:https://www.binance.com/en/support/announcement/2d83c325ab6e49c6bd6c5de8803b11a6|security incident recovery update 6 withdrawals reopen for more assets 2026 11 03": {
@@ -508,6 +510,15 @@
       "telegram_chat_id": -1003754072182,
       "telegram_date": 1797046763,
       "recorded_at": "2026-12-12T03:39:23.500693+00:00"
+    },
+    "tech:OpenAI News:https://openai.com/index/the-judgement-bubble": {
+      "source": "OpenAI News",
+      "title": "The judgement bubble",
+      "relevance": "MEDIA",
+      "telegram_message_id": 1145,
+      "telegram_chat_id": -1003754072182,
+      "telegram_date": 1797396632,
+      "recorded_at": "2026-12-16T04:50:32.457982+00:00"
     }
   },
   "alert_checked_ids": [
