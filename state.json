@@ -111,7 +111,8 @@
     "tech:OpenAI News:https://openai.com/index/introducing-gpt-live-1-2",
     "tech:Google AI:https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
     "tech:OpenAI News:https://openai.com/index/human-oversight-of-ai-research",
-    "tech:Google AI:https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/"
+    "tech:Google AI:https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+    "tech:OpenAI News:https://openai.com/index/voyager"
   ],
   "published_messages": {
     "binance:https://www.binance.com/en/support/announcement/2d83c325ab6e49c6bd6c5de8803b11a6|security incident recovery update 6 withdrawals reopen for more assets 2026 11 03": {
@@ -545,6 +546,15 @@
       "telegram_chat_id": -1003754072182,
       "telegram_date": 1797611273,
       "recorded_at": "2026-12-18T16:27:53.867726+00:00"
+    },
+    "tech:OpenAI News:https://openai.com/index/voyager": {
+      "source": "OpenAI News",
+      "title": "Introducing OpenAI Voyager",
+      "relevance": "MEDIA",
+      "telegram_message_id": 1171,
+      "telegram_chat_id": -1003754072182,
+      "telegram_date": 1797882909,
+      "recorded_at": "2026-12-21T19:55:09.496724+00:00"
     }
   },
   "alert_checked_ids": [
