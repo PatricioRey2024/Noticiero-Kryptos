@@ -112,7 +112,8 @@
     "tech:Google AI:https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
     "tech:OpenAI News:https://openai.com/index/human-oversight-of-ai-research",
     "tech:Google AI:https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
-    "tech:OpenAI News:https://openai.com/index/voyager"
+    "tech:OpenAI News:https://openai.com/index/voyager",
+    "federal_reserve:https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm"
   ],
   "published_messages": {
     "binance:https://www.binance.com/en/support/announcement/2d83c325ab6e49c6bd6c5de8803b11a6|security incident recovery update 6 withdrawals reopen for more assets 2026 11 03": {
@@ -555,6 +556,15 @@
       "telegram_chat_id": -1003754072182,
       "telegram_date": 1797882909,
       "recorded_at": "2026-12-21T19:55:09.496724+00:00"
+    },
+    "federal_reserve:https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm": {
+      "source": "Federal Reserve",
+      "title": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
+      "relevance": "MEDIA",
+      "telegram_message_id": 1178,
+      "telegram_chat_id": -1003754072182,
+      "telegram_date": 1797961148,
+      "recorded_at": "2026-12-22T17:39:08.327394+00:00"
     }
   },
   "alert_checked_ids": [
