@@ -115,7 +115,8 @@
     "tech:OpenAI News:https://openai.com/index/voyager",
     "federal_reserve:https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
     "tech:OpenAI News:https://openai.com/index/animating-worlds",
-    "tech:Google AI:https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/"
+    "tech:Google AI:https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+    "coinbase:nvdtd2pb84tw:mwvzvz9j0gzc"
   ],
   "published_messages": {
     "binance:https://www.binance.com/en/support/announcement/2d83c325ab6e49c6bd6c5de8803b11a6|security incident recovery update 6 withdrawals reopen for more assets 2026 11 03": {
@@ -567,6 +568,15 @@
       "telegram_chat_id": -1003754072182,
       "telegram_date": 1797961148,
       "recorded_at": "2026-12-22T17:39:08.327394+00:00"
+    },
+    "coinbase:nvdtd2pb84tw:mwvzvz9j0gzc": {
+      "source": "Coinbase Status",
+      "title": "Disabled Sends/Receives - SEIEVM Network",
+      "relevance": "MEDIA",
+      "telegram_message_id": 1194,
+      "telegram_chat_id": -1003754072182,
+      "telegram_date": 1798219249,
+      "recorded_at": "2026-12-25T17:20:49.750293+00:00"
     }
   },
   "alert_checked_ids": [
