@@ -119,7 +119,9 @@
     "coinbase:nvdtd2pb84tw:mwvzvz9j0gzc",
     "coinbase:bpnc3712b2qf:snq5766jdq1g",
     "tech:Google AI:https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
-    "tech:Google AI:https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/"
+    "tech:Google AI:https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+    "federal_reserve:https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261229a.htm",
+    "coinbase:s6h7wngjbs7h:7q840psnwtxq"
   ],
   "published_messages": {
     "binance:https://www.binance.com/en/support/announcement/2d83c325ab6e49c6bd6c5de8803b11a6|security incident recovery update 6 withdrawals reopen for more assets 2026 11 03": {
@@ -580,6 +582,15 @@
       "telegram_chat_id": -1003754072182,
       "telegram_date": 1798219249,
       "recorded_at": "2026-12-25T17:20:49.750293+00:00"
+    },
+    "coinbase:s6h7wngjbs7h:7q840psnwtxq": {
+      "source": "Coinbase Status",
+      "title": "Disabled Trading & Send/Receives Delayed - Bittensor (TAO)",
+      "relevance": "ALTA",
+      "telegram_message_id": 1210,
+      "telegram_chat_id": -1003754072182,
+      "telegram_date": 1798653298,
+      "recorded_at": "2026-12-30T17:54:58.257104+00:00"
     }
   },
   "alert_checked_ids": [
